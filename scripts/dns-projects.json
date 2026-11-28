@@ -78,5 +78,10 @@
     "subdomain": "spi3",
     "target": "m-masaki72.github.io",
     "proxied": false
+  },
+  {
+    "subdomain": "hitokoto",
+    "target": "hitokoto-mensetsu.pages.dev",
+    "proxied": true
   }
 ]
