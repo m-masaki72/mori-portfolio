@@ -11,6 +11,7 @@ npm run preview   # Preview production build
 npm run astro ... # Astro CLI (e.g. astro add, astro check)
 npm run sync-dns  # Cloudflare DNS / Pages custom domains from scripts/dns-projects.json (.env required)
 npm run gsc -- inspect  # Search Console API で本番 sitemap の全 URL のインデックス状況（sites / sitemaps / submit も。登録リクエストは API に無い）
+npm run devto -- drafts/devto-xxx.md  # dev.to に下書き投稿（2回目からは同じ記事を更新。ID は drafts/devto-ids.json）。キーは DEVTO_API_KEY（Windows のユーザー環境変数）。英訳は canonical_url をブログ記事に向ける
 npm run audit-seo # 全サブドメインの検索向けメタ情報（OGP・JSON-LD・favicon・sitemap・重複インデックス等）を一括チェック。引数でホスト絞り込み
 ```
 

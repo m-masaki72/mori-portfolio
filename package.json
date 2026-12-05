@@ -12,7 +12,8 @@
     "astro": "astro",
     "audit-seo": "node scripts/audit-seo.mjs",
     "gsc": "pyenv exec python scripts/search_console.py",
-    "sync-dns": "node --env-file-if-exists=.env scripts/sync-dns.mjs"
+    "sync-dns": "node --env-file-if-exists=.env scripts/sync-dns.mjs",
+    "devto": "node scripts/devto.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.1",
