@@ -144,6 +144,6 @@ GC はたしかに減りました。でも、フレーム時間はほとんど�
 
 ### AI への頼み方
 
-- 第32回 [AIのクセ、CLAUDE.mdに書いてる？ 同じ頼み方で70回、落とし穴は10回→0回](https://www.youtube.com/watch?v=KcCKT9hAn1g)
+- 第32回 [AIのクセ、CLAUDE.mdに書いてる？ 同じ頼み方で70回、落とし穴は10回→0回](https://www.youtube.com/watch?v=KcCKT9hAn1g)（Zenn：[CLAUDE.md の比べ方と判定スクリプト](https://zenn.dev/masaki_mori72/articles/38499661c3c555)）
 
 ※Unity Technologies の公式チャンネルではありません。
