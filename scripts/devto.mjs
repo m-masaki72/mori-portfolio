@@ -51,5 +51,7 @@ if (!id) {
   writeFileSync(tmp, JSON.stringify(ids, null, 2) + "\n");
   renameSync(tmp, idsPath);
 }
-console.log(`${id ? "更新" : "作成"}: id=${data.id} published=${data.published}`);
-console.log(data.published ? data.url : `下書き: https://dev.to/dashboard （編集: ${data.url}/edit）`);
+// v1 API の応答には published が無く、公開済みかは published_at で分かる
+const published = data.published ?? Boolean(data.published_at);
+console.log(`${id ? "更新" : "作成"}: id=${data.id} published=${published}`);
+console.log(published ? data.url :`下書き: https://dev.to/dashboard （編集: ${data.url}/edit）`);
