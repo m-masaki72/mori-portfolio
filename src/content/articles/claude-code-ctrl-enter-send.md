@@ -2,6 +2,7 @@
 title: "Claude Code を「Ctrl+Enter / Cmd+Enter で送信」にする（Windows Terminal・iTerm2）"
 description: "Claude Code を Enter で改行・Ctrl+Enter（Mac は Cmd+Enter）で送信にする設定。Windows Terminal と iTerm2 の両方で、ターミナル側と Claude Code 側に必要な設定とハマりどころをまとめました。"
 pubDate: 2026-10-03
+updatedDate: 2026-12-17
 tags: ["Claude Code", "Windows Terminal", "iTerm2"]
 originalUrl: "https://mementomori7272.hatenablog.com/entry/2026/10/03/014641"
 ---
@@ -10,6 +11,8 @@ originalUrl: "https://mementomori7272.hatenablog.com/entry/2026/10/03/014641"
 Windows Terminal・iTerm2 のどちらも、ターミナル側と Claude Code 側の両方の設定が必要でした。
 
 ※ 2026-10-04 追記：Mac（iTerm2）の手順を記事の末尾に追加しました。
+
+※ 2026-12-17 追記：順番待ちのメッセージをすぐ送るキー（`chat:sendNow`）について追加しました。
 
 **環境**：Windows 10 / Windows Terminal 1.24 / PowerShell 7.6 / Claude Code 2.1.286
 
@@ -87,6 +90,28 @@ Claude Code には、**Ctrl+X → Enter で送信する割り当てが最初か�
 
 2026年10月時点で、これといったベストプラクティスは見つかりませんでした。Windows Terminal か Claude Code のどちらかが Ctrl+Enter をそのまま扱えるようになれば、この回避策は要らなくなります。
 
+## 追記：順番待ちにせず、すぐ送りたいとき（chat:sendNow）
+
+この記事の設定では、Claude が作業中に送ったメッセージは順番待ちになります。待たずに読ませたいときのために、Claude Code には `chat:sendNow` という操作があります（2.1.275 以降）。順番待ちのメッセージと、入力中の文章をすぐに送ります。
+
+[公式ドキュメント](https://code.claude.com/docs/en/keybindings)によると、最初から割り当てられているキーは **Ctrl+Enter** と **Ctrl+X → Ctrl+S** の2つです。
+
+ここで注意が必要です。この記事の設定では、Ctrl+Enter（Mac は Cmd+Enter）を押すと、ターミナルが「Ctrl+X → Enter」に置き換えます。届くのは `chat:queueSubmit` なので、**Ctrl+Enter を押しても「すぐ送る」にはなりません**。すぐ送りたいときは、Ctrl+X → Ctrl+S を使います。
+
+| キー | 操作 | Claude が作業中のとき |
+|---|---|---|
+| Ctrl+Enter（この記事の設定） | `chat:queueSubmit` | 順番待ちになる |
+| Ctrl+X → Ctrl+S | `chat:sendNow` | 順番待ちの分と入力中の文章を、すぐに送る |
+
+Claude が作業していなければ、どちらも普通の送信になります。
+
+`chat:sendNow` は、進行中の作業を中断することがあります。公式ドキュメントの説明では、次のように分かれます（2.1.281 以降）。
+
+- シェルコマンドやサブエージェントなど、バックグラウンドに移せるものを実行中：裏に回して続けたまま、メッセージを読む
+- 返答を書いているだけのとき、または移せないものを実行中：そこで中断して、メッセージを読む
+
+順番待ちといっても、作業が全部終わるまで待つとは限りません。Claude がツールを実行している間に送ったメッセージは、そのツールが終わった時点で、同じ作業の途中に渡されます。急ぎでなければ、Ctrl+Enter で送っておくだけでも足ります。
+
 ## 追記：Mac（iTerm2）で「Cmd+Enter で送信」にする
 
 Mac の iTerm2 でも、**Enter で改行・Cmd+Enter で送信** にしました。仕組みは Windows と同じで、Cmd+Enter を「Ctrl+X → Enter」に置き換えます。
@@ -140,6 +165,7 @@ Claude Code を再起動すると反映されます。Windows と同じく、Cla
 ### 参考文献
 
 - [Customize keyboard shortcuts - Claude Code Docs](https://code.claude.com/docs/en/keybindings)
+- [Interactive mode（順番待ちのメッセージの扱い） - Claude Code Docs](https://code.claude.com/docs/en/interactive-mode)
 - [Configure your terminal for Claude Code - Claude Code Docs](https://code.claude.com/docs/en/terminal-config)
 - [anthropics/claude-code #5064（Windows Terminal で Ctrl+Enter が改行になる件）](https://github.com/anthropics/claude-code/issues/5064)
 - [anthropics/claude-code #92771（Windows 版で修飾キーが失われる件）](https://github.com/anthropics/claude-code/issues/92771)
