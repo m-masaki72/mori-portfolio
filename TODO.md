@@ -10,6 +10,10 @@
 - [x] gcp-vm-egress-404-gzip に Standard ティアの結果を追記（10-28。Carrier Peering は消えず効果なし、と訂正。関連2記事も修正）
 - [x] Moeter の掲載画像から「性癖」の文言を外した（10-25。生成元は moeter の front/scripts/ogp-card.html、ポートフォリオ用だけ差し替え）
 
+## Sakana AI の続編記事（1本目は 12-17 公開の sakana-fugu-max-claude-code。比較用の課題・採点・ログは `C:\tools\fugu-bench`）
+- [ ] 定額プランを1か月使い、どのくらいで上限に当たるかを記事にする（時期は未定。$20 の Standard から。使える量は非公表）
+- [ ] Sakana Code の Windows 版が出たら試し、Claude Code 経由のときと値段・時間を比べる（12-16 時点で未対応）
+
 ## インデックス対策（10-20 フェーズ1・GitHub 側のリンク整備は完了）
 - [ ] 新規記事の公開は週2〜3本までに抑える
 - [ ] 重点記事10本を決め、Search Console の URL 検査で1日2〜3本ずつ登録リクエスト
