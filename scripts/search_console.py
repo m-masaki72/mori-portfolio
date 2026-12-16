@@ -6,6 +6,7 @@
   python scripts/search_console.py inspect <URL> ...     # 指定した URL だけ
   python scripts/search_console.py sitemaps              # 送信済み sitemap の状態
   python scripts/search_console.py submit                # sitemap-index.xml を送信し直す
+  python scripts/search_console.py submit <sitemapのURL> ...  # サブドメインのアプリの sitemap を送信
   --site <プロパティ>  で対象を変える（既定は morilab-garage.com を含むもの。sc-domain: を優先）
 
 認証は共有 OAuth クライアント ~/.claude/credentials/youtube_client_secret.json を使う（新規作成しない）。
@@ -148,8 +149,9 @@ def main():
     elif args.command == "sitemaps":
         cmd_sitemaps(sc, site)
     elif args.command == "submit":
-        sc.sitemaps().submit(siteUrl=site, feedpath=SITEMAP).execute()
-        print(f"送信しました: {SITEMAP}")
+        for sitemap in args.urls or [SITEMAP]:
+            sc.sitemaps().submit(siteUrl=site, feedpath=sitemap).execute()
+            print(f"送信しました: {sitemap}")
 
 
 if __name__ == "__main__":

@@ -22,9 +22,10 @@
 - [x] 移設した古い記事（Jenkins・Rider・Unity）を今の内容に更新して updatedDate を付ける
 - [x] はてなブログにテーマページへのリンク記事を1本置く（10-25）
 - [x] GitHub プロフィールのピン留めを設定（SANA_8BIT_VST を先頭に）
-- [ ] Search Console で sitemap を再送信し、テーマページ（claude-code・gcp）を登録リクエスト
+- [x] Search Console で sitemap を再送信（12-17）
+- [ ] テーマページ（claude-code・gcp）を登録リクエスト（API に無いので URL 検査の画面から。12-17 時点で2ページとも Google に未認識）
 
 ## 計測
 - [ ] Search Console でインデックス状況を確認（再申請前）
-- [ ] Search Console に lux-meter.morilab-garage.com を登録し、sitemap.xml を送信（2026-10-18 に github.io から移転。必要なら robots.txt も置く）
-- [ ] Search Console に spi3.morilab-garage.com を登録し、sitemap.xml を送信（2026-10-20 公開）
+- [x] lux-meter.morilab-garage.com の sitemap.xml を送信（12-17。ドメインプロパティに含まれるので個別の登録は不要）
+- [x] spi3.morilab-garage.com の sitemap.xml を送信（12-17）
