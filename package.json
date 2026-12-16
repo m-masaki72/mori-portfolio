@@ -11,6 +11,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "audit-seo": "node scripts/audit-seo.mjs",
+    "check-articles": "node scripts/check-articles.mjs",
     "gsc": "pyenv exec python scripts/search_console.py",
     "sync-dns": "node --env-file-if-exists=.env scripts/sync-dns.mjs",
     "devto": "node scripts/devto.mjs"

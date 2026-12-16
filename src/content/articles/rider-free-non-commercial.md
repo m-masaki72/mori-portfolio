@@ -47,7 +47,7 @@ Rider の良さは、有償の IDE らしく、最初から入っている機能
 
 Rider を開いたところです。いろいろな機能があって、ウィンドウが多いです。IDE なので当然といえば当然ですが。
 
-![Rider を開いたところ](/articles/rider-free-non-commercial/1.png)
+![Rider を開いたところ](/articles/rider-free-non-commercial/1.webp)
 
 検索、ファイラー、デバッガなど、よく使うウィンドウはどれも標準の機能でつながっているので、使っていて不自由を感じません。機能が多いわりに、Visual Studio と比べても動作が軽い印象があります。
 
@@ -57,11 +57,11 @@ Rider を開いたところです。いろいろな機能があって、ウィ�
 
 特に何も設定しなくても、静的解析が効きます。イメージはこんな感じです。
 
-![静的解析の結果が表示されている画面](/articles/rider-free-non-commercial/2.png)
+![静的解析の結果が表示されている画面](/articles/rider-free-non-commercial/2.webp)
 
 ややこしく見えますが、普段コードを書いていて一番使う機能がここです。
 
-![💡マークから修正案を選ぶところ](/articles/rider-free-non-commercial/3.png)
+![💡マークから修正案を選ぶところ](/articles/rider-free-non-commercial/3.webp)
 
 改善できそうなところに 💡 マークを付けてくれます。そこを押すと、問題点と修正したコードを出してくれます。選ぶだけで、より安全なコードに書き換えてくれます。
 
