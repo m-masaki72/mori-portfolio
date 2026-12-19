@@ -83,5 +83,10 @@
     "subdomain": "hitokoto",
     "target": "hitokoto-mensetsu.pages.dev",
     "proxied": true
+  },
+  {
+    "subdomain": "oshi-channel-card",
+    "target": "ghs.googlehosted.com",
+    "proxied": false
   }
 ]
