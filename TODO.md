@@ -23,9 +23,9 @@
 - [x] はてなブログにテーマページへのリンク記事を1本置く（10-25）
 - [x] GitHub プロフィールのピン留めを設定（SANA_8BIT_VST を先頭に）
 - [x] Search Console で sitemap を再送信（12-17）
-- [ ] テーマページ（claude-code・gcp）を登録リクエスト（API に無いので URL 検査の画面から。12-17 時点で2ページとも Google に未認識）
+- [x] テーマページ（claude-code・gcp）を登録リクエスト（12-22 照会: 2ページとも 12-16 にクロール済み・インデックス未登録。2027-02 上旬の再計測まで様子見）
 
 ## 計測
-- [ ] Search Console でインデックス状況を確認（再申請前）
+- [ ] Search Console でインデックス状況を確認（再申請前。12-22 時点は全92 URL 中、登録1（トップのみ）・クロール済み未登録11・未認識80。次は 2027-02 上旬）
 - [x] lux-meter.morilab-garage.com の sitemap.xml を送信（12-17。ドメインプロパティに含まれるので個別の登録は不要）
 - [x] spi3.morilab-garage.com の sitemap.xml を送信（12-17）
